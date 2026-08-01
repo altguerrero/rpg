@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "w1-240-high-voice",
+    "label": "World 1 · 240m · high energy · voice · no urgency",
+    "expected": [
+      "intentional_free_time",
+      "no_low_value_filler"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 240,
+      "recommendedMinutes": 63,
+      "intentionallyFreeMinutes": 177,
+      "unusedReason": "Recovery margin: more work would exceed today’s useful training ceiling.",
+      "learningBlocks": 3,
+      "administrationBlocks": 1,
+      "isSplit": true,
+      "blocks": [
+        {
+          "templateId": "pronunciation-foundation",
+          "category": "world_focus",
+          "minutes": 25,
+          "phase": "morning",
+          "potentialXp": 15
+        },
+        {
+          "templateId": "listening-discrimination",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "morning",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "controlled-speaking",
+          "category": "transfer",
+          "minutes": 15,
+          "phase": "morning",
+          "potentialXp": 17
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "morning",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-20-no-voice",
+    "label": "World 1 · 20m · voice unavailable",
+    "expected": [
+      "silent_substitute",
+      "within_budget"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 20,
+      "recommendedMinutes": 20,
+      "intentionallyFreeMinutes": 0,
+      "unusedReason": "The useful recommendation uses the full available window.",
+      "learningBlocks": 2,
+      "administrationBlocks": 0,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "listening-discrimination",
+          "category": "world_focus",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "silent-sound-mapping",
+          "category": "world_focus",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "low-energy",
+    "label": "Low energy day",
+    "expected": [
+      "reduced_load",
+      "no_xp_penalty"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 45,
+      "recommendedMinutes": 42,
+      "intentionallyFreeMinutes": 3,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 3,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 30,
+          "phase": "single",
+          "potentialXp": 15
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 2,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical-repair",
+    "label": "Critical repair active",
+    "expected": [
+      "repair_selected"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "grammar-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 5
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "targeted-grammar-repair",
+          "category": "repair",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "maintenance-due",
+    "label": "Maintenance due",
+    "expected": [
+      "maintenance_bounded"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "grammar-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 5
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "maintenance-dormant",
+    "label": "Maintenance dormant",
+    "expected": [
+      "stable_skill_not_forced"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "grammar-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 5
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "maintenance-reactivated",
+    "label": "Dormant skill reactivated",
+    "expected": [
+      "targeted_repair"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "targeted-vocabulary-repair",
+          "category": "repair",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "w4-weak-listening",
+    "label": "World 4 · weak listening",
+    "expected": [
+      "listening_priority"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "targeted-listening-repair",
+          "category": "repair",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "w5-90",
+    "label": "World 5 · 90m",
+    "expected": [
+      "deep_output",
+      "transfer"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 90,
+      "recommendedMinutes": 88,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "listening-fuel",
+          "category": "maintenance",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 6
+        },
+        {
+          "templateId": "connected-speech",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 6
+        },
+        {
+          "templateId": "interactive-conversation",
+          "category": "world_focus",
+          "minutes": 30,
+          "phase": "single",
+          "potentialXp": 20
+        },
+        {
+          "templateId": "production-writing",
+          "category": "world_focus",
+          "minutes": 30,
+          "phase": "single",
+          "potentialXp": 20
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        },
+        {
+          "templateId": "roleplay-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "w7-boss-prep",
+    "label": "World 7 · boss preparation",
+    "expected": [
+      "readiness_work",
+      "boss_not_scheduled"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "cross-accent-listening",
+          "category": "maintenance",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 7
+        },
+        {
+          "templateId": "source-synthesis",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "professional-delivery",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 14
+        },
+        {
+          "templateId": "shadowing-specialist",
+          "category": "optional",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 6
+        },
+        {
+          "templateId": "register-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 12
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "w8-writing-deterioration",
+    "label": "World 8 · writing deterioration",
+    "expected": [
+      "writing_reactivated"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "writing-maintenance",
+          "category": "maintenance",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 8
+        },
+        {
+          "templateId": "speaking-maintenance",
+          "category": "maintenance",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 8
+        },
+        {
+          "templateId": "goal-directed-practice",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 15
+        },
+        {
+          "templateId": "targeted-writing-repair",
+          "category": "repair",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        },
+        {
+          "templateId": "register-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "split-180-240",
+    "label": "180–240m split session",
+    "expected": [
+      "multiple_phases",
+      "single_xp_identity"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 210,
+      "recommendedMinutes": 177,
+      "intentionallyFreeMinutes": 33,
+      "unusedReason": "Recovery margin: more work would exceed today’s useful training ceiling.",
+      "learningBlocks": 8,
+      "administrationBlocks": 1,
+      "isSplit": true,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 20,
+          "phase": "morning",
+          "potentialXp": 8
+        },
+        {
+          "templateId": "grammar-maintenance",
+          "category": "maintenance",
+          "minutes": 12,
+          "phase": "morning",
+          "potentialXp": 7
+        },
+        {
+          "templateId": "word-pronunciation",
+          "category": "maintenance",
+          "minutes": 12,
+          "phase": "morning",
+          "potentialXp": 7
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 45,
+          "phase": "morning",
+          "potentialXp": 18
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 35,
+          "phase": "afternoon",
+          "potentialXp": 14
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 25,
+          "phase": "afternoon",
+          "potentialXp": 20
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 20,
+          "phase": "closing",
+          "potentialXp": 19
+        },
+        {
+          "templateId": "shadowing-specialist",
+          "category": "optional",
+          "minutes": 5,
+          "phase": "closing",
+          "potentialXp": 6
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "closing",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "external-equivalent",
+    "label": "Equivalent external activity",
+    "expected": [
+      "equivalence_decision",
+      "explanation"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "listening-fuel",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 5
+        },
+        {
+          "templateId": "connected-speech",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 6
+        },
+        {
+          "templateId": "interactive-conversation",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 16
+        },
+        {
+          "templateId": "production-writing",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 14
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        },
+        {
+          "templateId": "roleplay-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-anki",
+    "label": "Manual Anki estimate",
+    "expected": [
+      "manual_origin",
+      "anki_cap"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "grammar-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 5
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 15,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 10,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "near-ready",
+    "label": "Near-ready boss state",
+    "expected": [
+      "almost_ready",
+      "actions"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ready",
+    "label": "Ready boss state",
+    "expected": [
+      "ready_requires_no_blockers"
+    ],
+    "uiState": "normal",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "weekly-overdue",
+    "label": "Weekly review overdue",
+    "expected": [
+      "overdue",
+      "xp_once"
+    ],
+    "uiState": "review_overdue",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "monthly-unavailable",
+    "label": "Monthly calibration unavailable",
+    "expected": [
+      "not_due",
+      "no_xp"
+    ],
+    "uiState": "review_unavailable",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "all-completed",
+    "label": "All planned work resolved",
+    "expected": [
+      "stop_or_optional_expansion"
+    ],
+    "uiState": "all_completed",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "persistence-error",
+    "label": "Persistence error",
+    "expected": [
+      "form_retained",
+      "retry_available"
+    ],
+    "uiState": "persistence_error",
+    "result": {
+      "availableMinutes": 60,
+      "recommendedMinutes": 58,
+      "intentionallyFreeMinutes": 2,
+      "unusedReason": "Extra practice would add little value under the current priority and repetition limits.",
+      "learningBlocks": 5,
+      "administrationBlocks": 1,
+      "isSplit": false,
+      "blocks": [
+        {
+          "templateId": "vocabulary-maintenance",
+          "category": "maintenance",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 4
+        },
+        {
+          "templateId": "comprehensible-immersion",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 13
+        },
+        {
+          "templateId": "world-reading",
+          "category": "world_focus",
+          "minutes": 20,
+          "phase": "single",
+          "potentialXp": 11
+        },
+        {
+          "templateId": "retelling-transfer",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 9
+        },
+        {
+          "templateId": "guided-writing",
+          "category": "transfer",
+          "minutes": 5,
+          "phase": "single",
+          "potentialXp": 10
+        },
+        {
+          "templateId": "quest-log",
+          "category": "administration",
+          "minutes": 3,
+          "phase": "single",
+          "potentialXp": 2
+        }
+      ]
+    }
+  }
+]
